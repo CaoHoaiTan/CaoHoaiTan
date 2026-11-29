@@ -1,7 +1,7 @@
 <!-- quote_start -->
-_**"High thoughts must have high language."**_
+_**"My definition of success is control."**_
 
-— Aristophanes
+— Kenneth Branagh
 <!-- quote_end -->
 
 <br>
