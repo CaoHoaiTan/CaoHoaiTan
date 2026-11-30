@@ -1,7 +1,7 @@
 <!-- quote_start -->
-_**"My definition of success is control."**_
+_**"One never does wrong by doing right."**_
 
-— Kenneth Branagh
+— Norman Vincent Peale
 <!-- quote_end -->
 
 <br>
