@@ -1,7 +1,7 @@
 <!-- quote_start -->
-_**"One never does wrong by doing right."**_
+_**"He who knows how to wait need make no concessions."**_
 
-— Norman Vincent Peale
+— Sigmund Freud
 <!-- quote_end -->
 
 <br>
