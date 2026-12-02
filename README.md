@@ -1,7 +1,7 @@
 <!-- quote_start -->
-_**"He who knows how to wait need make no concessions."**_
+_**"Absurdity is the ecstasy of intellectualism."**_
 
-— Sigmund Freud
+— Criss Jami
 <!-- quote_end -->
 
 <br>
