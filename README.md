@@ -1,7 +1,7 @@
 <!-- quote_start -->
-_**"Absurdity is the ecstasy of intellectualism."**_
+_**"The greatest value of a picture is when it forces us to notice what we never expected to see."**_
 
-— Criss Jami
+— John Tukey
 <!-- quote_end -->
 
 <br>
