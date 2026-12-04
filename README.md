@@ -1,7 +1,7 @@
 <!-- quote_start -->
-_**"The greatest value of a picture is when it forces us to notice what we never expected to see."**_
+_**"He who loses wealth loses much; he who loses a friend loses more; but he that loses his courage loses all."**_
 
-— John Tukey
+— Miguel de Cervantes
 <!-- quote_end -->
 
 <br>
