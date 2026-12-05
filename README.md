@@ -1,7 +1,7 @@
 <!-- quote_start -->
-_**"He who loses wealth loses much; he who loses a friend loses more; but he that loses his courage loses all."**_
+_**"From morning till night, we should never rely on a single thing."**_
 
-— Miguel de Cervantes
+— Huang Po
 <!-- quote_end -->
 
 <br>
