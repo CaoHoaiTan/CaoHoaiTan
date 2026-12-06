@@ -1,7 +1,7 @@
 <!-- quote_start -->
-_**"From morning till night, we should never rely on a single thing."**_
+_**"A leader leads by example, not by force."**_
 
-— Huang Po
+— Sun Tzu
 <!-- quote_end -->
 
 <br>
