@@ -1,7 +1,7 @@
 <!-- quote_start -->
-_**"A leader leads by example, not by force."**_
+_**"The salvation of the world lies in the human heart."**_
 
-— Sun Tzu
+— Vaclav Havel
 <!-- quote_end -->
 
 <br>
