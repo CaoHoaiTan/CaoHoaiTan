@@ -1,7 +1,7 @@
 <!-- quote_start -->
-_**"The salvation of the world lies in the human heart."**_
+_**"Success is not the result of making money; making money is the result of success - and success is in direct proportion to our service."**_
 
-— Vaclav Havel
+— Earl Nightingale
 <!-- quote_end -->
 
 <br>
