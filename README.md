@@ -1,7 +1,7 @@
 <!-- quote_start -->
-_**"Stop wasting time defending your problems and work on addressing them instead."**_
+_**"Nothing is really work unless you would rather be doing something else."**_
 
-— Celestine Chua
+— James Matthew Barrie
 <!-- quote_end -->
 
 <br>
