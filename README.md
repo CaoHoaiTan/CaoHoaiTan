@@ -1,7 +1,7 @@
 <!-- quote_start -->
-_**"Nothing is really work unless you would rather be doing something else."**_
+_**"If you want to be happy, set a goal that commands your thoughts, liberates your energy, and inspires your hopes."**_
 
-— James Matthew Barrie
+— Andrew Carnegie
 <!-- quote_end -->
 
 <br>
