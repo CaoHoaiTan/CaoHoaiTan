@@ -1,7 +1,7 @@
 <!-- quote_start -->
-_**"If you want to be happy, set a goal that commands your thoughts, liberates your energy, and inspires your hopes."**_
+_**"To become what you are not, behave as you do not."**_
 
-— Andrew Carnegie
+— T.S. Eliot
 <!-- quote_end -->
 
 <br>
