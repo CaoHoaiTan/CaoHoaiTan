@@ -1,7 +1,7 @@
 <!-- quote_start -->
-_**"To become what you are not, behave as you do not."**_
+_**"A goal is a dream with a deadline."**_
 
-— T.S. Eliot
+— Napoleon Hill
 <!-- quote_end -->
 
 <br>
