@@ -1,7 +1,7 @@
 <!-- quote_start -->
-_**"A goal is a dream with a deadline."**_
+_**"You are not only responsible for what you say, but also for what you do not say."**_
 
-— Napoleon Hill
+— Martin Luther
 <!-- quote_end -->
 
 <br>
