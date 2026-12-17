@@ -1,7 +1,7 @@
 <!-- quote_start -->
-_**"A dream you dream alone is only a dream. A dream you dream together is reality."**_
+_**"Life is much like going to the gym. The most painful part is deciding to go. Once you get past that, it's easy."**_
 
-— Yoko Ono
+— Robert Kiyosaki
 <!-- quote_end -->
 
 <br>
