@@ -1,7 +1,7 @@
 <!-- quote_start -->
-_**"Life is much like going to the gym. The most painful part is deciding to go. Once you get past that, it's easy."**_
+_**"Start the day with love, spend the day with love, fill the day with love and end the day with love."**_
 
-— Robert Kiyosaki
+— Sathya Sai Baba
 <!-- quote_end -->
 
 <br>
