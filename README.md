@@ -1,7 +1,7 @@
 <!-- quote_start -->
-_**"Others have seen what is and asked why. I have seen what could be and asked why not"**_
+_**"Health is the greatest of all possessions."**_
 
-— Pablo Picasso
+— Jonathan Swift
 <!-- quote_end -->
 
 <br>
