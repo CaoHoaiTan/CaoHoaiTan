@@ -1,7 +1,7 @@
 <!-- quote_start -->
-_**"Health is the greatest of all possessions."**_
+_**"We ourselves feel that what we are doing is just a drop in the ocean. But the ocean would be less because of that missing drop."**_
 
-— Jonathan Swift
+— Mother Teresa
 <!-- quote_end -->
 
 <br>
