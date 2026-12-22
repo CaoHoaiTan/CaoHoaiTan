@@ -1,7 +1,7 @@
 <!-- quote_start -->
-_**"We ourselves feel that what we are doing is just a drop in the ocean. But the ocean would be less because of that missing drop."**_
+_**"Facts are the enemy of truth."**_
 
-— Mother Teresa
+— Miguel de Cervantes
 <!-- quote_end -->
 
 <br>
