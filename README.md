@@ -1,7 +1,7 @@
 <!-- quote_start -->
-_**"Facts are the enemy of truth."**_
+_**"You are not only responsible for what you say, but also for what you do not say."**_
 
-— Miguel de Cervantes
+— Martin Luther
 <!-- quote_end -->
 
 <br>
