@@ -1,7 +1,7 @@
 <!-- quote_start -->
-_**"You are not only responsible for what you say, but also for what you do not say."**_
+_**"In a world of change, the learners shall inherit the earth, while the learned shall find themselves perfectly suited for a world that no longer exists."**_
 
-— Martin Luther
+— Eric Hoffer
 <!-- quote_end -->
 
 <br>
