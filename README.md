@@ -1,7 +1,7 @@
 <!-- quote_start -->
-_**"Change is hardest at the beginning, messiest in the middle and best at the end."**_
+_**"Preoccupied with a single leaf you won't see the tree."**_
 
-— Robin Sharma
+— Unknown
 <!-- quote_end -->
 
 <br>
