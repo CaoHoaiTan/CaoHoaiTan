@@ -1,7 +1,7 @@
 <!-- quote_start -->
-_**"Preoccupied with a single leaf you won't see the tree."**_
+_**"It's your life-but only if you make it so."**_
 
-— Unknown
+— Eleanor Roosevelt
 <!-- quote_end -->
 
 <br>
