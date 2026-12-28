@@ -1,7 +1,7 @@
 <!-- quote_start -->
-_**"It's your life-but only if you make it so."**_
+_**"It is the power of thought that gives man power over nature."**_
 
-— Eleanor Roosevelt
+— Hans Christian Andersen
 <!-- quote_end -->
 
 <br>
