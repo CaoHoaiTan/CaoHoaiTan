@@ -1,7 +1,7 @@
 <!-- quote_start -->
-_**"It is the power of thought that gives man power over nature."**_
+_**"The difference between winning and losing is most often not quitting."**_
 
-— Hans Christian Andersen
+— Walt Disney
 <!-- quote_end -->
 
 <br>
