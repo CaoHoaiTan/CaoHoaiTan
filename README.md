@@ -1,7 +1,7 @@
 <!-- quote_start -->
-_**"The difference between winning and losing is most often not quitting."**_
+_**"Failure is feedback. Learn from it and move on."**_
 
-— Walt Disney
+— Jack Butcher
 <!-- quote_end -->
 
 <br>
