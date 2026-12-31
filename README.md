@@ -1,7 +1,7 @@
 <!-- quote_start -->
-_**"Failure is feedback. Learn from it and move on."**_
+_**"If the grass is greener on the other side, maybe that's because you're not taking good care of your grass."**_
 
-— Jack Butcher
+— Unknown
 <!-- quote_end -->
 
 <br>
