@@ -1,7 +1,7 @@
 <!-- quote_start -->
-_**"Most people achieved their greatest success one step beyond what looked like their greatest failure."**_
+_**"The less people know, the more stubbornly they know it."**_
 
-— Brian Tracy
+— Osho
 <!-- quote_end -->
 
 <br>
